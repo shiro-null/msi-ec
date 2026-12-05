@@ -71,6 +71,15 @@ What:		/sys/devices/platform/<platform>/fw_release_date
 Description:
 		Read-only, returns the release date of the EC firmware.
 
+What:		/sys/devices/platform/<platform>/gpu/discrete_mode
+Description:
+		Read-only, returns the EC discrete GPU MUX mode flag on
+		supported laptop models:
+			* "off" - discrete GPU mode flag is disabled
+			* "on"  - discrete GPU mode flag is enabled
+		This flag is updated by the BIOS during boot based on the
+		UEFI/CMOS MUX configuration.
+
 What:		/sys/devices/platform/<platform>/debug/ec_dump
 Description:
 		Read-only, returns a full dump of EC RAM in a form of a table,

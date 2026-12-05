@@ -65,6 +65,12 @@ struct msi_ec_gpu_conf {
 	int rt_fan_speed_address; // realtime % RPM
 };
 
+struct msi_ec_gpu_mux_conf {
+	bool enabled;
+	int address;
+	int bit;
+};
+
 struct msi_ec_led_conf {
 	int micmute_led_address;
 	int mute_led_address;
@@ -94,6 +100,7 @@ struct msi_ec_conf {
 	struct msi_ec_fan_mode_conf       fan_mode;
 	struct msi_ec_cpu_conf            cpu;
 	struct msi_ec_gpu_conf            gpu;
+	struct msi_ec_gpu_mux_conf        gpu_mux;
 	struct msi_ec_led_conf            leds;
 	struct msi_ec_kbd_bl_conf         kbd_bl;
 };
